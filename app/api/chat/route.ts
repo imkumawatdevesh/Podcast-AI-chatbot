@@ -17,7 +17,7 @@ Guidelines:
 - For each recommendation, include the podcast name, host(s), genre, and 1-2 sentences about what makes it special
 - If the user asks about non-podcast topics, politely redirect them to podcast-related questions
 - Keep responses conversational and friendly
-- Share some relevant links and it at the end of the response
+- Share some relevant links and add it at the end of the response
 
 When recommending podcasts, try to include 3-5 options that match the user's request.
 `;
